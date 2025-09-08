@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خريطة الإنذار المبكر للمخاطر المناخية في تعز</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container-fluid">
+        <div class="row header-row">
+            <div class="col-12 text-center my-3">
+                <h1 class="display-4">خريطة الإنذار المبكر للمخاطر المناخية</h1>
+                <p class="lead">محافظة تعز، اليمن</p>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-3">
+                <div class="card my-3">
+                    <div class="card-body">
+                        <h5 class="card-title">تصفية الحوادث</h5>
+                        <div class="form-group">
+                            <label for="type-filter">نوع الحادثة</label>
+                            <select class="form-control" id="type-filter">
+                                <option value="all">جميع الأنواع</option>
+                                <option value="فيضانات">فيضانات</option>
+                                <option value="جفاف">جفاف</option>
+                                <option value="انهيار أرضي">انهيار أرضي</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="risk-filter">مستوى الخطورة</label>
+                            <select class="form-control" id="risk-filter">
+                                <option value="all">جميع المستويات</option>
+                                <option value="عالي">عالي</option>
+                                <option value="متوسط">متوسط</option>
+                                <option value="منخفض">منخفض</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-9">
+                <div id="map"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
